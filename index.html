@@ -314,9 +314,9 @@ footer{padding:40px 0 110px;color:#77778a;font-size:13px;border-top:1px solid va
   // Fases do preço (horário de Brasília). Cada fase acaba de verdade: o cupom também expira na Hotmart.
   var BASE = 'https://pay.hotmart.com/D108576979A';
   var FASES = [
-    // 11/12: o R$ 19,90 voltou "por tempo limitado" (sem data na tela). Fim interno: 25/12 às 23h59.
-    // ate: null = não mostra data nem contagem.
-    {fim: '2026-12-25T23:59:00-03:00', cupom: 'PROMO1990', preco: 'R$ 19,90', ate: null,
+    // 11/12: o R$ 19,90 voltou "por tempo limitado", sem data (cupom PROMO1990 sem validade na Hotmart).
+    // Não acaba sozinho: quando o usuário desativar o cupom, trocar esta fase à mão. ate: null = sem data nem contagem.
+    {fim: '2099-12-31T23:59:00-03:00', cupom: 'PROMO1990', preco: 'R$ 19,90', ate: null,
      bar: '🔥 VOLTOU: DE R$ 97 POR <b>R$ 19,90</b> · POR TEMPO LIMITADO', tag: 'CUPOM PROMO1990 · TEMPO LIMITADO'}
   ];
   var agora = Date.now(), f = null;
