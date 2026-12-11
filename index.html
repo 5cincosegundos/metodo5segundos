@@ -6,7 +6,7 @@
 <title>Método 5 Segundos · Séries animadas virais com IA</title>
 <meta name="description" content="O método por trás do canal 5 Segundos: 2 milhões de visualizações sem aparecer, sem desenhar e sem editar. Você manda 1 arquivo pro Claude e ele faz o vídeo.">
 <meta property="og:title" content="Método 5 Segundos · Séries animadas virais com IA">
-<meta property="og:description" content="De R$ 97 por R$ 19,90 até 08/12. O método por trás de 2 milhões de views com IA.">
+<meta property="og:description" content="De R$ 97 por R$ 19,90, por tempo limitado. O método por trás de 2 milhões de views com IA.">
 <meta property="og:image" content="assets/capa.jpg">
 <meta name="theme-color" content="#0b0b10">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -143,7 +143,7 @@ footer{padding:40px 0 110px;color:#77778a;font-size:13px;border-top:1px solid va
 </head>
 <body>
 
-<div class="bar" id="bar">🔥 PROMOÇÃO: DE R$ 97 POR <b>R$ 19,90</b> · SÓ ATÉ 08/12 ÀS 23H59</div>
+<div class="bar" id="bar">🔥 VOLTOU: DE R$ 97 POR <b>R$ 19,90</b> · POR TEMPO LIMITADO</div>
 
 <div class="wrap">
   <div class="logo"><div class="ring">5</div><span>MÉTODO 5 SEGUNDOS</span></div>
@@ -258,7 +258,7 @@ footer{padding:40px 0 110px;color:#77778a;font-size:13px;border-top:1px solid va
   <div class="wrap">
     <div class="offer">
       <img src="assets/capa.jpg" alt="Capa do Método 5 Segundos">
-      <div class="coupon" id="cup">CUPOM PROMO1990 · ATÉ 08/12</div>
+      <div class="coupon" id="cup">CUPOM PROMO1990 · TEMPO LIMITADO</div>
       <div class="old">De <s>R$ 97,00</s> por apenas</div>
       <div class="new" id="nw">R$ 19,90</div>
       <div class="parc" id="pc">à vista (ou parcelado no cartão)</div>
@@ -269,7 +269,7 @@ footer{padding:40px 0 110px;color:#77778a;font-size:13px;border-top:1px solid va
         <li><b>Extra:</b> a série "O Pix de 1 Milhão" completa (bíblia, votos e 6 roteiros)</li>
       </ul>
       <a class="cta" id="cta2" href="https://pay.hotmart.com/D108576979A?offDiscount=PROMO1990">QUERO POR R$ 19,90<small>pagamento seguro pela Hotmart · acesso imediato</small></a>
-      <div class="price-line" id="pl2">A promoção acaba em 08/12 às 23h59. Depois, o preço sobe.</div>
+      <div class="price-line" id="pl2">Promoção por tempo limitado. Depois, o preço sobe.</div>
     </div>
     <div class="guarantee">
       <div class="seal">7<small>DIAS</small></div>
@@ -296,7 +296,7 @@ footer{padding:40px 0 110px;color:#77778a;font-size:13px;border-top:1px solid va
   <div class="wrap">
     <div class="ring" style="width:64px;height:64px;font-size:34px;margin:0 auto 18px;border-width:7px">5</div>
     <h2 class="imp">Você tem <span class="y">5 segundos.</span><br>Começa agora ou deixa pra depois?</h2>
-    <a class="cta" id="cta3" style="margin-top:14px" href="https://pay.hotmart.com/D108576979A?offDiscount=PROMO1990">QUERO O MÉTODO POR R$ 19,90<small>promoção válida até 08/12 às 23h59</small></a>
+    <a class="cta" id="cta3" style="margin-top:14px" href="https://pay.hotmart.com/D108576979A?offDiscount=PROMO1990">QUERO O MÉTODO POR R$ 19,90<small>promoção por tempo limitado</small></a>
   </div>
 </section>
 
@@ -307,17 +307,17 @@ footer{padding:40px 0 110px;color:#77778a;font-size:13px;border-top:1px solid va
   </div>
 </footer>
 
-<div class="sticky"><div class="in"><div class="p" id="stp">Promoção até 08/12<br><b>R$ 19,90</b></div><a class="cta" id="cta4" href="https://pay.hotmart.com/D108576979A?offDiscount=PROMO1990">QUERO AGORA</a></div></div>
+<div class="sticky"><div class="in"><div class="p" id="stp">Tempo limitado<br><b>R$ 19,90</b></div><a class="cta" id="cta4" href="https://pay.hotmart.com/D108576979A?offDiscount=PROMO1990">QUERO AGORA</a></div></div>
 
 <script>
 (function(){
   // Fases do preço (horário de Brasília). Cada fase acaba de verdade: o cupom também expira na Hotmart.
   var BASE = 'https://pay.hotmart.com/D108576979A';
   var FASES = [
-    {fim: '2026-12-08T23:59:00-03:00', cupom: 'PROMO1990', preco: 'R$ 19,90', ate: '08/12',
-     bar: '🔥 PROMOÇÃO: DE R$ 97 POR <b>R$ 19,90</b> · SÓ ATÉ 08/12 ÀS 23H59', tag: 'CUPOM PROMO1990 · ATÉ 08/12'},
-    {fim: '2026-12-25T23:59:00-03:00', cupom: 'LANCAMENTO5', preco: 'R$ 48,50', ate: '25/12',
-     bar: '🎄 CUPOM DE LANÇAMENTO: <b>50% OFF</b> SÓ ATÉ 25/12 ÀS 23H59', tag: 'CUPOM LANCAMENTO5'}
+    // 11/12: o R$ 19,90 voltou "por tempo limitado" (sem data na tela). Fim interno: 25/12 às 23h59.
+    // ate: null = não mostra data nem contagem.
+    {fim: '2026-12-25T23:59:00-03:00', cupom: 'PROMO1990', preco: 'R$ 19,90', ate: null,
+     bar: '🔥 VOLTOU: DE R$ 97 POR <b>R$ 19,90</b> · POR TEMPO LIMITADO', tag: 'CUPOM PROMO1990 · TEMPO LIMITADO'}
   ];
   var agora = Date.now(), f = null;
   for (var i = 0; i < FASES.length; i++) { if (agora < new Date(FASES[i].fim).getTime()) { f = FASES[i]; break; } }
@@ -339,6 +339,15 @@ footer{padding:40px 0 110px;color:#77778a;font-size:13px;border-top:1px solid va
   $('cta1').firstChild.textContent = 'QUERO O MÉTODO POR ' + f.preco;
   $('cta2').firstChild.textContent = 'QUERO POR ' + f.preco;
   $('cta3').firstChild.textContent = 'QUERO O MÉTODO POR ' + f.preco;
+  if (!f.ate) {
+    $('cta3').querySelector('small').textContent = 'promoção por tempo limitado';
+    $('pl1').innerHTML = 'De <s>R$ 97</s> por <b>' + f.preco + '</b> · por tempo limitado';
+    $('pl2').innerHTML = 'Promoção por tempo limitado. Depois, o preço sobe.<br>Se o desconto não aparecer no checkout, digite o cupom <b>' + f.cupom + '</b>.';
+    $('stp').innerHTML = 'Tempo limitado<br><b>' + f.preco + '</b>';
+    ['count','cl'].forEach(function(id){ $(id).style.display = 'none'; });
+    setTimeout(function(){ location.reload(); }, Math.min(2147483000, Math.max(1000, new Date(f.fim).getTime() - Date.now() + 1000)));
+    return;
+  }
   $('cta3').querySelector('small').textContent = 'válido até ' + f.ate + ' às 23h59';
   $('pl1').innerHTML = 'De <s>R$ 97</s> por <b>' + f.preco + '</b> · por tempo limitado';
   $('pl2').innerHTML = 'O desconto acaba em ' + f.ate + ' às 23h59. Depois, o preço sobe.<br>Se o desconto não aparecer no checkout, digite o cupom <b>' + f.cupom + '</b>.';
